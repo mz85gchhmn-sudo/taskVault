@@ -1,4 +1,4 @@
-import bcrypt from " bcrypt";
+import bcrypt from "bcrypt";
 import User from "../models/User.js";
 
 const SALT_ROUNDS=10;

@@ -1,3 +1,6 @@
+import dns from 'dns';
+dns.setServers(['8.8.8.8', '8.8.4.4']);
+
 import mongoose from 'mongoose';
 
 
@@ -9,4 +12,4 @@ const connectDb= async ()=>{
         console.log(error.message);
     }
 }
-module.exports = connectDb;
+export default connectDb;
